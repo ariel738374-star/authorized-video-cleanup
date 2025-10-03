@@ -1,3 +1,3 @@
 # Authorized Video Cleanup
 
-This project aims to provide a comprehensive solution for authorized video cleanup using GPU inpainting techniques.
+This project provides a solution for cleaning up authorized video content using a combination of backend and frontend technologies, along with Docker support.

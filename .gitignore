@@ -1,12 +1,5 @@
-# Node.js
-node_modules/
-
-# Python
+*.pyc
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# Docker
-*.env
-*.log
+.env
+node_modules/
+.DS_Store
